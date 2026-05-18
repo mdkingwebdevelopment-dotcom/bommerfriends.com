@@ -1,0 +1,24 @@
+[data-hero="naruto"] {
+  --hero-primary: #ff6b00;
+  --hero-glow: rgba(255, 107, 0, 0.6);
+}
+
+[data-hero="sasuke"] {
+  --hero-primary: #7b2fff;
+  --hero-glow: rgba(123, 47, 255, 0.6);
+}
+
+[data-hero="gojo"] {
+  --hero-primary: #00f5ff;
+  --hero-glow: rgba(0, 245, 255, 0.5);
+}
+
+[data-hero="kira"] {
+  --hero-primary: #dc143c;
+  --hero-glow: rgba(220, 20, 60, 0.6);
+}
+
+[data-hero="luffy"] {
+  --hero-primary: #ff1744;
+  --hero-glow: rgba(255, 23, 68, 0.5);
+}
